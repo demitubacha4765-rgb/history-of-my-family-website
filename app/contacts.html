@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — Webflow Studio</title>
+    <link rel="icon" href="../Gemini_Generated_Image_i3jtobi3jtobi3jt.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+    <style>
+         :root {
+            --bg: #0b0f12;
+            --card: #101721cc;
+            --muted: #9aa4b2;
+            --accent1: #7c3aed;
+            --accent2: #06b6d4;
+        }
+        
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            margin: 0;
+            font-family: Inter, system-ui, Segoe UI;
+            background: var(--bg);
+            color: #f1f5f9;
+            overflow-x: hidden;
+        }
+        /* gradient top bar */
+        
+        .hero-gradient {
+            height: 6px;
+            width: 100%;
+            background: linear-gradient(90deg, var(--accent1), var(--accent2));
+        }
+        /* container */
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 60px 24px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+        
+        @media(max-width:900px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* left side */
+        
+        .left h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 46px;
+            margin-bottom: 20px;
+        }
+        
+        .left p {
+            color: var(--muted);
+            font-size: 16px;
+            line-height: 1.7;
+        }
+        
+        .buttons {
+            display: flex;
+            gap: 10px;
+            margin: 24px 0;
+        }
+        
+        .buttons button {
+            background: linear-gradient(90deg, var(--accent1), var(--accent2));
+            border: none;
+            padding: 10px 18px;
+            border-radius: 10px;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        
+        .testimonial {
+            margin-top: 30px;
+            font-size: 14px;
+            color: var(--muted);
+        }
+        
+        .testimonial strong {
+            color: #fff;
+        }
+        /* right side form */
+        
+        form {
+            background: var(--card);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        
+        form label {
+            font-size: 14px;
+            color: var(--muted);
+        }
+        
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 12px 14px;
+            background: #0d131b;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 8px;
+            color: #fff;
+            font-size: 14px;
+        }
+        
+        form textarea {
+            resize: none;
+            min-height: 100px;
+        }
+        
+        form button {
+            margin-top: 10px;
+            background: linear-gradient(90deg, var(--accent1), var(--accent2));
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            color: white;
+            font-weight: 600;
+            font-size: 15px;
+            cursor: pointer;
+            transition: opacity .2s;
+        }
+        
+        form button:hover {
+            opacity: 0.85;
+        }
+        /* footer */
+        
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 14px;
+            padding: 40px 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="hero-gradient"></div>
+
+    <div class="container">
+        <!-- Left Side -->
+        <div class="left">
+            <h1>Contact us</h1>
+            <p>We’d love to hear more about your project. Fill out the form with as much detail as you can, and we’ll be in touch to discuss how we can help bring your idea to reality.</p>
+            <div class="buttons">
+                <button>Start a Project</button>
+                <button style="background:#1e293b;">Book a Call</button>
+            </div>
+            <div class="testimonial">
+                <p>“We are blessed to have met this team and will do everything we can to include them in our orbit for future projects.”</p>
+                <strong>— Amanda T., Product Owner</strong>
+            </div>
+        </div>
+        <section id="contact " style="max-width:800px;margin:36px auto;padding:18px;border-radius:12px;background:transparent;border:1px solid rgba(255,255,255,0.02) ">
+            <h2 style="font-size:22px;margin:0 0 8px ">Start a project</h2>
+            <p style="color:var(--muted);margin:0 0 12px ">Tell us a little about your needs and we'll get back within 48 hours.</p>
+            <div>
+                <form onsubmit="submitForm(event) " style="display:grid;grid-template-columns:1fr 1fr;gap:12px ">
+                    <input name="name " placeholder="first name " required style="padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit" />
+                    <input name="email " placeholder="last name " required type="email " style="padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit " />
+                    <input name="name " placeholder="Email adress" required style="padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit " />
+                    <input name="name " placeholder="password " required style="padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit " />
+                    <input name="name " placeholder="Age  " required style="padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit " />
+                    <input name="name " placeholder="Sex " required style="padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit " />
+                    <textarea name="message " placeholder="Project brief " rows="4 " style="grid-column:1 / -1;padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit "></textarea>
+                    <button type="submit " style="grid-column:1 / -1;padding:12px;border-radius:10px;background:linear-gradient(90deg,var(--accent1),var(--accent2));border:none;color:white;font-weight:700 ">Send project brief</button>
+                </form>
+            </div>
+
+        </section>
+    </div>
+
+    <footer>
+        <p>© <span id="year"></span> Webflow Studio — All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>

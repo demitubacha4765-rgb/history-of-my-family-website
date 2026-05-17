@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bacha Mijana Family-Members</title>
+    <link rel="icon" href="../Gemini_Generated_Image_i3jtobi3jtobi3jt.png">
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<style>
+    /* Fonts */
+    
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: #fff8f5;
+        color: #330000;
+        line-height: 1.6;
+    }
+    /* Containers */
+    
+    .container {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 0 1rem;
+    }
+    /* Header */
+    
+    .site-header {
+        background: #b30000;
+        color: #ffd700;
+        padding: 1rem 0;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+    
+    .header-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .site-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.5rem;
+        margin: 0;
+    }
+    
+    .main-nav a {
+        text-decoration: none;
+        color: #ffd700;
+        margin-left: 1rem;
+        font-weight: 500;
+    }
+    
+    .main-nav a:hover,
+    .main-nav a.active {
+        text-decoration: underline;
+    }
+    /* Hero Section (optional if you want a banner) */
+    
+    .hero {
+        background: linear-gradient(135deg, #ffcccc, #b30000);
+        color: #fff;
+        padding: 4rem 1rem;
+        text-align: center;
+        border-radius: 8px;
+    }
+    
+    .hero h2 {
+        font-family: 'Playfair Display', serif;
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+    
+    .hero p {
+        font-size: 1.2rem;
+        margin-bottom: 2rem;
+    }
+    
+    .btn-primary {
+        display: inline-block;
+        background: #ffd700;
+        color: #b30000;
+        font-weight: 600;
+        padding: 0.8rem 1.5rem;
+        border-radius: 6px;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+    
+    .btn-primary:hover {
+        background: #ffeb99;
+        color: #990000;
+    }
+    /* Members Section */
+    
+    .members-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1.5rem;
+        margin-top: 2rem;
+    }
+    
+    .member-card {
+        background: #fff0e5;
+        padding: 1.5rem;
+        border-left: 6px solid #b30000;
+        border-radius: 8px;
+        text-align: center;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+    
+    .member-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 6px;
+        margin-bottom: 0.5rem;
+    }
+    
+    .member-card h4 {
+        color: #b30000;
+        margin: 0.5rem 0;
+    }
+    
+    .member-card p {
+        margin: 0;
+    }
+    /* Footer */
+    
+    .site-footer {
+        background: #330000;
+        color: #ffd700;
+        text-align: center;
+        padding: 1rem 0;
+        margin-top: 2rem;
+        font-size: 0.9rem;
+    }
+    
+    .footer-inner {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 2rem 0;
+    }
+    
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 2rem;
+        margin-bottom: 2rem;
+    }
+    
+    .footer-brand .brand-logo {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .logo-icon {
+        width: 32px;
+        height: 32px;
+        background: linear-gradient(135deg, #ffcc99, #b30000);
+        border-radius: 8px;
+    }
+    
+    .brand-name {
+        font-weight: 700;
+        font-size: 1.1rem;
+        color: #ffd700;
+    }
+    
+    .brand-text {
+        color: #ffd700;
+        font-size: 0.9rem;
+    }
+    
+    .footer-section h4 {
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+        color: #ffd700;
+    }
+    
+    .footer-section ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    
+    .footer-section ul li {
+        margin-bottom: 0.5rem;
+    }
+    
+    .footer-section ul li a {
+        color: #ffd700;
+        text-decoration: none;
+        transition: color 0.3s;
+    }
+    
+    .footer-section ul li a:hover {
+        color: #ffeb99;
+    }
+    
+    .social-icons {
+        display: flex;
+        gap: 0.5rem;
+        margin-top: 0.5rem;
+    }
+    
+    .social-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        background-color: #b30000;
+        border-radius: 6px;
+        color: #ffd700;
+        transition: background 0.3s;
+    }
+    
+    .social-icon:hover {
+        background-color: #990000;
+    }
+    
+    .footer-bottom {
+        border-top: 1px solid #660000;
+        padding-top: 1rem;
+        text-align: center;
+        color: #ffd700;
+        font-size: 0.85rem;
+    }
+</style>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <h1 class="site-title">Bacha Mijana Family</h1>
+            <nav class="main-nav">
+                <a href="Home.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="members.html" class="active">Members</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="memories.html">Memories</a>
+                <a href="login.php">login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="content">
+            <h2>Family Members</h2>
+            <p>Below are some of our family members. You can expand this page with photos and longer bios.</p>
+
+            <div class="members-grid">
+                <div class="member-card">
+                    <img src="images/person-placeholder.png" alt="Member photo" />
+                    <h4>Abebe Bacha</h4>
+                    <p>Patriarch — teacher, storyteller.</p>
+                </div>
+
+                <div class="member-card">
+                    <img src="images/person-placeholder.png" alt="Member photo" />
+                    <h4>Almaz Mijana</h4>
+                    <p>Matriarch — gardener and cook.</p>
+                </div>
+
+                <div class="member-card">
+                    <img src="images/person-placeholder.png" alt="Member photo" />
+                    <h4>Yared Bacha</h4>
+                    <p>Engineer — loves photography.</p>
+                </div>
+
+                <div class="member-card">
+                    <img src="images/person-placeholder.png" alt="Member photo" />
+                    <h4>Selam Bacha</h4>
+                    <p>Student — musician and writer.</p>
+                </div>
+            </div>
+
+            <p class="muted">Tip: replace placeholders in <code>images/</code> with actual family photos (same filenames), or add real filenames here.</p>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-grid">
+                <!-- Brand / About -->
+                <div class="footer-brand">
+                    <div class="brand-logo">
+                        <div class="logo-icon"></div>
+                        <span class="brand-name">Bacha Mijana</span>
+                    </div>
+                    <p class="brand-text">Celebrating memories, love, and togetherness.</p>
+                </div>
+
+                <!-- Services -->
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Family Events</a></li>
+                        <li><a href="#">Story Sharing</a></li>
+                        <li><a href="#">Photo Gallery</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company -->
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="Home.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="members.html">Members</a></li>
+                        <li><a href="Gallery.html">Gallery</a></li>
+                        <li><a href="Memories.html">Memories</a></li>
+                        <li><a href="login.php">login</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social Icons -->
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon twitter">
+                            <!-- Twitter SVG -->
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M24 4.557c-.883.392-1.832.656-2.828.775 ..."/>
+                        </svg>
+                        </a>
+                        <a href="#" class="social-icon facebook">
+                            <!-- Facebook SVG -->
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M22 12c0-5.522-4.478-10-10-10S2 6.478 2 12c0 5 ..."/>
+                        </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Bacha Mijana Family. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>About wakshum Bacha</title>
+
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.ico">
+    <link rel="icon" href="../Gemini_Generated_Image_i3jtobi3jtobi3jt.png">
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Theme CSS -->
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+
+    <script>
+        const storedTheme = localStorage.getItem('theme')
+
+        const getPreferredTheme = () => {
+            if (storedTheme) {
+                return storedTheme
+            }
+            return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'light'
+        }
+
+        const setTheme = function(theme) {
+            if (theme === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                document.documentElement.setAttribute('data-bs-theme', 'dark')
+            } else {
+                document.documentElement.setAttribute('data-bs-theme', theme)
+            }
+        }
+
+        setTheme(getPreferredTheme())
+
+        window.addEventListener('DOMContentLoaded', () => {
+            var el = document.querySelector('.theme-icon-active');
+            if (el != 'undefined' && el != null) {
+                const showActiveTheme = theme => {
+                    const activeThemeIcon = document.querySelector('.theme-icon-active use')
+                    const btnToActive = document.querySelector(`[data-bs-theme-value="${theme}"]`)
+                    const svgOfActiveBtn = btnToActive.querySelector('.mode-switch use').getAttribute('href')
+
+                    document.querySelectorAll('[data-bs-theme-value]').forEach(element => {
+                        element.classList.remove('active')
+                    })
+
+                    btnToActive.classList.add('active')
+                    activeThemeIcon.setAttribute('href', svgOfActiveBtn)
+                }
+
+                window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+                    if (storedTheme !== 'light' || storedTheme !== 'dark') {
+                        setTheme(getPreferredTheme())
+                    }
+                })
+
+                showActiveTheme(getPreferredTheme())
+
+                document.querySelectorAll('[data-bs-theme-value]')
+                    .forEach(toggle => {
+                        toggle.addEventListener('click', () => {
+                            const theme = toggle.getAttribute('data-bs-theme-value')
+                            localStorage.setItem('theme', theme)
+                            setTheme(theme)
+                            showActiveTheme(theme)
+                        })
+                    })
+
+            }
+        })
+        const cards = document.querySelectorAll(".card img");
+        const lightbox = document.getElementById("lightbox");
+        const lightImg = document.getElementById("lightImg");
+
+        cards.forEach(img => {
+            img.onclick = () => {
+                lightbox.classList.add("active");
+                lightImg.src = img.src;
+            }
+        });
+
+        function filterGallery(type, e) {
+            document.querySelectorAll(".filters button").forEach(b => b.classList.remove("active"));
+            e.target.classList.add("active");
+
+            document.querySelectorAll(".card").forEach(card => {
+                card.style.display = (type === "all" || card.dataset.type === type) ? "block" : "none";
+            });
+        }
+
+        /* search */
+        document.getElementById("search").addEventListener("keyup", function() {
+            let value = this.value.toLowerCase();
+            document.querySelectorAll(".card").forEach(card => {
+                const name = card.dataset.name.toLowerCase();
+                card.style.display = name.includes(value) ? "block" : "none";
+            });
+        });
+    </script>
+
+</head>
+
+<body class="ultra-bg">
+    <div class="ultra-accent"></div>
+
+    <!-- Header start -->
+    <header class="header-absolute header-sticky">
+        <!-- Nav START -->
+        <nav class="navbar navbar-expand-xl">
+            <div class="container">
+                <!-- Logo START -->
+                <a class="navbar-brand" href="index.html">
+                    <!-- Logo START -->
+                    <a class="navbar-brand" href="Home.html">
+                        <div class="brand" style="display:flex; align-items:center;">
+                            <div class="logo">B</div>
+                            <div>
+                                <div class="brand-text">Bacha Mijana</div>
+                                <div style="font-size:12px;color:var(--muted);margin-top:2px;">Design • Build • Launch</div>
+                            </div>
+                        </div>
+                    </a>
+                    <!-- Logo END -->
+                </a>
+                <!-- Logo END -->
+
+                <!-- Main navbar START -->
+                <div class="navbar-collapse collapse" id="navbarCollapse">
+                    <ul class="navbar-nav navbar-nav-scroll dropdown-hover ms-auto">
+
+                        <!-- Nav item -->
+                        <li class="nav-item">
+                            <a class="nav-link active" href="Home.html" data-bs-auto-close="outside" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Home</a>
+                        </li>
+
+                        <!-- Nav item -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-haspopup="true" aria-expanded="false">Pages</a>
+                            <ul class="dropdown-menu">
+                                <!-- Dropdown submenu -->
+                                <li class="dropdown dropend">
+                                    <a class="nav-link dropdown-link dropdown-toggle" data-bs-toggle="dropdown" href="#">About the family</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="about-wakshum-Bacha.html">Wakshum-Bacha-family</a></li>
+                                        <li><a class="dropdown-item" href="about-Itenesh-Bacha.html">Itenesh-Bacha-family</a></li>
+                                        <li><a class="dropdown-item" href="about-Abare-Bacha.html">Abare-Bacha-family</a></li>
+                                        <li><a class="dropdown-item" href="about-Maste-Bacha.html">Maste-Bacha-family</a></li>
+                                        <li><a class="dropdown-item" href="about-Nuguse-Bacha.html">Sena-Bacha-family</a></li>
+                                        <li><a class="dropdown-item" href="about-Damitu-Bacha.html">Damitu-Bacha-family</a></li>
+                                        <li><a class="dropdown-item" href="about-Dasale-Bacha.html">Dasale-Bacha-family</a></li>
+                                        <li><a class="dropdown-item" href="about-Ayantu-Bacha.html">Ayantu-Bacha-family</a></li>
+                                        <li><a class="dropdown-item" href="about-Dani'el-Bacha.html">Dani'el-Bacha-family</a></li>
+                                    </ul>
+                                </li>
+
+                        </li>
+                        </ul>
+                        </li>
+                        <!-- Nav item -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-haspopup="true" aria-expanded="false">Gallery</a>
+                            <ul class="dropdown-menu">
+                                <!-- Dropdown submenu -->
+                                <li class="dropdown dropend">
+                                    <a class="nav-link dropdown-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Img of family</a>
+                                    <ul class="dropdown-menu" data-bs-popper="none">
+                                        <li> <a class="dropdown-item" href="Img-Wakshum-Bacha.html">Img Wakshum Bacha</a></li>
+                                        <li> <a class="dropdown-item" href="Img-Itenesh-Bacha.html">Img Itenesh Bacha</a></li>
+                                        <li> <a class="dropdown-item" href="Img-Abare-Bacha.html">Img Abara Bacha</a></li>
+                                        <li> <a class="dropdown-item" href="Img-Maste-Bacha.html">Img Maste Bacha</a></li>
+                                        <li> <a class="dropdown-item" href="Img-Nuguse-Bacha.html">Img Sena Bacha</a></li>
+                                        <li> <a class="dropdown-item" href="Img-Damitu-Bacha.html">Img Damitu Bacha</a></li>
+                                        <li> <a class="dropdown-item" href="Img-dasale-Bacha.html">Img dasale Bacha</a></li>
+                                        <li> <a class="dropdown-item" href="Img-Ayantu-Bacha.html">Img Ayantu Bacha </a></li>
+                                        <li> <a class="dropdown-item" href="Img-Dani'el-Bacha.html">Img Dani'el Bacha</a></li>
+                                        <li> <a class="dropdown-item" href="Img-Bacha.html">Img Bacha</a></li>
+                                    </ul>
+                                </li>
+                        </li>
+                        </ul>
+                        </li>
+
+                        <!-- Nav item -->
+                        <li class="nav-item"> <a class="nav-link" href="contact.html">services</a> </li>
+                    </ul>
+                </div>
+
+                <!-- Buy now button -->
+                <li class="nav-item d-none d-sm-block ms-2">
+                    <a class="nav-link nav-contact" href="contact.html">Contact us</a>
+                </li>
+
+
+                <!-- Responsive navbar toggler -->
+                <li class="nav-item">
+                    <button class="navbar-toggler ms-sm-3 p-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-animation">
+							<span></span>
+							<span></span>
+							<span></span>
+						</span>
+					</button>
+                </li>
+
+            </div>
+        </nav>
+        <!-- Nav END -->
+    </header>
+    <!-- Header END -->
+
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="close" onclick="lightbox.classList.remove('active')">&times;</span>
+        <img id="lightImg">
+
+        <footer class="web-footer text-light position-relative overflow-hidden">
+            <!-- top glow arc -->
+            <div class="footer-glow"></div>
+
+            <div class="container position-relative">
+                <div class="row gy-5">
+
+                    <!-- Brand -->
+                    <div class="col-lg-4">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <div class="logo-circle">B</div>
+                            <h5 class="mb-0">Bacha Mijana</h5>
+                        </div>
+
+                        <p class="text-secondary small">
+                            Web development agency specializes in Webflow Development and UI/UX Design.
+                        </p>
+
+                        <span class="badge rounded-pill bg-info bg-opacity-10 text-info mb-3">
+          Certified Webflow Partner
+        </span>
+
+                        <div class="d-flex gap-3 social-modern">
+                            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                            <a href="#" aria-label="X"><i class="bi bi-telegram"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="bi bi-youtube"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        </div>
+
+                    </div>
+
+                    <!-- Services -->
+                    <div class="col-6 col-lg">
+                        <h6 class="footer-title">Services</h6>
+                        <ul class="list-unstyled footer-links">
+                            <li><a href="#">Webflow Development</a></li>
+                            <li><a href="#">UI/UX Design</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Products -->
+                    <div class="col-6 col-lg">
+                        <h6 class="footer-title">Products</h6>
+                        <ul class="list-unstyled footer-links">
+                            <li><a href="#">Iconstica</a></li>
+                            <li><a href="#">Flowblocks Library</a></li>
+                            <li><a href="#">CTA Gallery</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Explore -->
+                    <div class="col-6 col-lg">
+                        <h6 class="footer-title">Explore</h6>
+                        <ul class="list-unstyled footer-links">
+                            <li><a href="#">Webflow Templates</a></li>
+                            <li><a href="#">Framer Templates</a></li>
+                            <li><a href="#">Bootstrap Templates</a></li>
+                            <li><a href="#">Premium Figma Templates</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Resources -->
+                    <div class="col-6 col-lg">
+                        <h6 class="footer-title">Resources</h6>
+                        <ul class="list-unstyled footer-links">
+                            <li><a href="#">Webflow Cloneables</a></li>
+                            <li><a href="#">Figma Cloneables</a></li>
+                            <li><a href="#">Blog</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Help -->
+                    <div class="col-6 col-lg">
+                        <h6 class="footer-title">Help</h6>
+                        <ul class="list-unstyled footer-links">
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Template Support</a></li>
+                            <li><a href="#">Request Template</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </footer>
+
+
+
+        <!-- Back to top -->
+        <div class="back-top "></div>
+
+        <!-- Bootstrap JS -->
+        <script src="assets/vendor/bootstrap/dist/js/bootstrap.bundle.min.js "></script>
+
+        <!--Vendors-->
+        <script src="assets/vendor/purecounterjs/dist/purecounter_vanilla.js "></script>
+        <script src="assets/vendor/jarallax/jarallax.min.js "></script>
+        <script src="assets/vendor/swiper/swiper-bundle.min.js "></script>
+        <script src="assets/vendor/glightbox/js/glightbox.js "></script>
+
+        <!-- Theme Functions -->
+        <script src="assets/js/functions.js "></script>
+
+</body>
+
+</html>
